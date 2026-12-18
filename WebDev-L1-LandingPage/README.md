@@ -32,7 +32,7 @@ WebDev-L1-LandingPage/
 3. Open `index.html` in your browser.
 
 ## Internship
-Oasis Infobyte Summer Internship Program (OIBSIP)
+Oasis Infobyte Internship Program (OIBSIP)
 
 ## Author
 Neeraj Kumar
